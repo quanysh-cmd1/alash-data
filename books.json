@@ -1,5 +1,34 @@
 [
   {
+    "id": "11128f3c-ade3-41ff-85f7-d84316db48db",
+    "title": "Бетпердесіз қоғам",
+    "author": "Халыбек Әсия Қанатқызы",
+    "genre": "Публицистика",
+    "yearPublished": 2026,
+    "coverUrl": "https://cdn.jsdelivr.net/gh/quanysh-cmd1/alash-data@main/uploads/1797171483583_betperdesiz_qogam_cover.jpg",
+    "content": "",
+    "contentUrl": "https://cdn.jsdelivr.net/gh/quanysh-cmd1/alash-data@main/books/betperdesiz_qogam.md",
+    "description": "«Бетпердесіз қоғам» — небәрі 15 жастағы автор Халыбек Әсия Қанатқызының бүгінгі қоғамның ең өткір әрі жабық тақырыптарын бүкпесіз қозғайтын публицистикалық еңбегі.\n\nЖиырма тараудан тұратын бұл кітап төрт бөлімде ұлттық болмыс пен сана дағдарысын, жемқорлық пен екіжүзділікті, ауыл мен отбасы қасіретін, сондай-ақ цифрлық тәуелділік пен жалған намыс сияқты заманауи дерттерді батыл талдайды. Автор біреуді айыптауды емес, бетперделерді сыпырып тастап, шындықтың көзіне тура қарауды және өзгерісті әркім өзінен бастауды мақсат етеді.",
+    "price": 0,
+    "accessType": "free",
+    "moderationStatus": "published",
+    "status": "completed",
+    "slug": "betperdesiz-qogam",
+    "rating": 0,
+    "createdAt": 1797171657907,
+    "viewsCount": 0,
+    "likesCount": 0,
+    "commentsCount": 0,
+    "chaptersCount": 22,
+    "tags": [
+      "Публицистика",
+      "Қоғам",
+      "Ой-толғау",
+      "Жастар",
+      "Руханият"
+    ]
+  },
+  {
     "title": "Бір кем дүние",
     "author": "sezòshyà🤍",
     "genre": "Повесть",
